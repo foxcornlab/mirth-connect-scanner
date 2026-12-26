@@ -1,0 +1,1 @@
+[{"api_exposure":"internal","default_password":"changed","deployment":"docker-official","instance":"prod-hl7","keystore_rotated":"no","password_policy":"unset","product":"mirth","rbac":"missing","version":"4.5.2"},{"instance":"lab","product":"bridgelink","version":"26.3.1"}]
